@@ -1,0 +1,20 @@
+h2{
+font: size 50px;
+
+}
+
+h1{
+font-size: 100px;????
+
+}
+ 
+img{
+    width: 500px;
+    height: auto;
+}
+.botão{
+background-color:lightseagreen;
+}
+button:active{
+    background-color: chartreuse;
+}
